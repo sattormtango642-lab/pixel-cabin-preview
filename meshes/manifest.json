@@ -1,0 +1,616 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-29T09:55:27.872Z",
+  "meshes": {
+    "cabin__cabin-floor": {
+      "file": "cabin__cabin-floor.pmesh.gz",
+      "rawBytes": 499408,
+      "gzipBytes": 79528,
+      "triCount": 5786,
+      "vertexCount": 3188
+    },
+    "cabin__wall-north": {
+      "file": "cabin__wall-north.pmesh.gz",
+      "rawBytes": 1925932,
+      "gzipBytes": 361608,
+      "triCount": 20896,
+      "vertexCount": 13916
+    },
+    "cabin__wall-south": {
+      "file": "cabin__wall-south.pmesh.gz",
+      "rawBytes": 2057484,
+      "gzipBytes": 344823,
+      "triCount": 22228,
+      "vertexCount": 14993
+    },
+    "cabin__wall-west": {
+      "file": "cabin__wall-west.pmesh.gz",
+      "rawBytes": 1292264,
+      "gzipBytes": 214558,
+      "triCount": 14018,
+      "vertexCount": 9406
+    },
+    "cabin__wall-east": {
+      "file": "cabin__wall-east.pmesh.gz",
+      "rawBytes": 922792,
+      "gzipBytes": 143915,
+      "triCount": 10074,
+      "vertexCount": 6702
+    },
+    "cabin__east-shelf-lower": {
+      "file": "cabin__east-shelf-lower.pmesh.gz",
+      "rawBytes": 129384,
+      "gzipBytes": 23436,
+      "triCount": 1246,
+      "vertexCount": 895
+    },
+    "cabin__east-painting": {
+      "file": "cabin__east-painting.pmesh.gz",
+      "rawBytes": 127492,
+      "gzipBytes": 25228,
+      "triCount": 1172,
+      "vertexCount": 908
+    },
+    "cabin__mantel-frame": {
+      "file": "cabin__mantel-frame.pmesh.gz",
+      "rawBytes": 48888,
+      "gzipBytes": 8636,
+      "triCount": 360,
+      "vertexCount": 322
+    },
+    "cabin__mantel-candle": {
+      "file": "cabin__mantel-candle.pmesh.gz",
+      "rawBytes": 32192,
+      "gzipBytes": 8730,
+      "triCount": 208,
+      "vertexCount": 178
+    },
+    "cabin__work-table": {
+      "file": "cabin__work-table.pmesh.gz",
+      "rawBytes": 266660,
+      "gzipBytes": 50469,
+      "triCount": 2636,
+      "vertexCount": 1938
+    },
+    "cabin__jewelry-cabinet": {
+      "file": "cabin__jewelry-cabinet.pmesh.gz",
+      "rawBytes": 177132,
+      "gzipBytes": 31761,
+      "triCount": 1698,
+      "vertexCount": 1266
+    },
+    "cabin__cozy-armchair": {
+      "file": "cabin__cozy-armchair.pmesh.gz",
+      "rawBytes": 390748,
+      "gzipBytes": 97690,
+      "triCount": 4010,
+      "vertexCount": 2834
+    },
+    "cabin__entry-bench": {
+      "file": "cabin__entry-bench.pmesh.gz",
+      "rawBytes": 151420,
+      "gzipBytes": 30657,
+      "triCount": 1442,
+      "vertexCount": 1088
+    },
+    "cabin__floor-lamp": {
+      "file": "cabin__floor-lamp.pmesh.gz",
+      "rawBytes": 221432,
+      "gzipBytes": 67904,
+      "triCount": 2336,
+      "vertexCount": 1510
+    },
+    "cabin__plant-north": {
+      "file": "cabin__plant-north.pmesh.gz",
+      "rawBytes": 248720,
+      "gzipBytes": 110330,
+      "triCount": 2830,
+      "vertexCount": 1535
+    },
+    "cabin__jewelry-box": {
+      "file": "cabin__jewelry-box.pmesh.gz",
+      "rawBytes": 198348,
+      "gzipBytes": 48922,
+      "triCount": 1856,
+      "vertexCount": 1464
+    },
+    "cabin__shelf-books": {
+      "file": "cabin__shelf-books.pmesh.gz",
+      "rawBytes": 103580,
+      "gzipBytes": 18751,
+      "triCount": 938,
+      "vertexCount": 713
+    },
+    "cabin__shelf-cactus": {
+      "file": "cabin__shelf-cactus.pmesh.gz",
+      "rawBytes": 79672,
+      "gzipBytes": 30155,
+      "triCount": 684,
+      "vertexCount": 533
+    },
+    "cabin__shelf-orb": {
+      "file": "cabin__shelf-orb.pmesh.gz",
+      "rawBytes": 40864,
+      "gzipBytes": 14196,
+      "triCount": 304,
+      "vertexCount": 246
+    },
+    "cabin__desk-lamp": {
+      "file": "cabin__desk-lamp.pmesh.gz",
+      "rawBytes": 90044,
+      "gzipBytes": 30001,
+      "triCount": 824,
+      "vertexCount": 597
+    },
+    "cabin__desk-notebook": {
+      "file": "cabin__desk-notebook.pmesh.gz",
+      "rawBytes": 40360,
+      "gzipBytes": 7219,
+      "triCount": 268,
+      "vertexCount": 254
+    },
+    "cabin__armchair-pillow": {
+      "file": "cabin__armchair-pillow.pmesh.gz",
+      "rawBytes": 53844,
+      "gzipBytes": 16584,
+      "triCount": 576,
+      "vertexCount": 364
+    },
+    "cabin__item-mug": {
+      "file": "cabin__item-mug.pmesh.gz",
+      "rawBytes": 1365792,
+      "gzipBytes": 618652,
+      "triCount": 15916,
+      "vertexCount": 9042
+    },
+    "cabin__item-backpack": {
+      "file": "cabin__item-backpack.pmesh.gz",
+      "rawBytes": 1239816,
+      "gzipBytes": 333197,
+      "triCount": 13286,
+      "vertexCount": 8992
+    },
+    "item__earring": {
+      "file": "item__earring.pmesh.gz",
+      "rawBytes": 1380436,
+      "gzipBytes": 440370,
+      "triCount": 15450,
+      "vertexCount": 9520
+    },
+    "item__brooch": {
+      "file": "item__brooch.pmesh.gz",
+      "rawBytes": 1063608,
+      "gzipBytes": 406549,
+      "triCount": 11304,
+      "vertexCount": 7712
+    }
+  },
+  "cabin": {
+    "bgHex": "#121926",
+    "defaultWidth": 176,
+    "defaultHeight": 148,
+    "paletteColorCount": 92,
+    "totalTris": 129668,
+    "uniqueTris": 125592,
+    "framingVol": {
+      "w": 79,
+      "l": 73,
+      "h": 45,
+      "rotationCenter": [
+        39,
+        36
+      ]
+    },
+    "placements": [
+      {
+        "id": 1,
+        "name": "cabin-floor",
+        "kind": "sdf",
+        "meshKey": "cabin__cabin-floor",
+        "pos": [
+          0,
+          0,
+          0.4998999834060669
+        ],
+        "yawOffset": 0,
+        "labelZh": "木屋地板（底板）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 2,
+        "name": "wall-north",
+        "kind": "sdf",
+        "meshKey": "cabin__wall-north",
+        "pos": [
+          -4,
+          -27,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "北墙（壁炉）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 3,
+        "name": "wall-south",
+        "kind": "sdf",
+        "meshKey": "cabin__wall-south",
+        "pos": [
+          2,
+          29,
+          0.4998999834060669
+        ],
+        "yawOffset": 0,
+        "labelZh": "南墙（正门）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 4,
+        "name": "wall-west",
+        "kind": "sdf",
+        "meshKey": "cabin__wall-west",
+        "pos": [
+          -32.5,
+          0,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "西墙（大窗）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 5,
+        "name": "wall-east",
+        "kind": "sdf",
+        "meshKey": "cabin__wall-east",
+        "pos": [
+          32.5,
+          0,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "东墙",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 6,
+        "name": "east-shelf-lower",
+        "kind": "sdf",
+        "meshKey": "cabin__east-shelf-lower",
+        "pos": [
+          29.2,
+          -3,
+          12.499799990653992
+        ],
+        "yawOffset": 0,
+        "labelZh": "东墙下层壁挂架",
+        "layer": "wall-decor",
+        "attachToWall": "wall-east"
+      },
+      {
+        "id": 7,
+        "name": "east-shelf-upper",
+        "kind": "sdf",
+        "meshKey": "cabin__east-shelf-lower",
+        "pos": [
+          29.2,
+          -3,
+          19.09979999065399
+        ],
+        "yawOffset": 0,
+        "labelZh": "东墙上层壁挂架",
+        "layer": "wall-decor",
+        "attachToWall": "wall-east"
+      },
+      {
+        "id": 8,
+        "name": "east-painting",
+        "kind": "sdf",
+        "meshKey": "cabin__east-painting",
+        "pos": [
+          29.9,
+          15.5,
+          14.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "东墙夜月森林挂画",
+        "layer": "wall-decor",
+        "attachToWall": "wall-east"
+      },
+      {
+        "id": 9,
+        "name": "mantel-frame",
+        "kind": "sdf",
+        "meshKey": "cabin__mantel-frame",
+        "pos": [
+          -13.5,
+          -24.5,
+          18.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "壁炉台金框相框",
+        "layer": "wall-decor",
+        "attachToWall": "wall-north"
+      },
+      {
+        "id": 10,
+        "name": "mantel-candle",
+        "kind": "sdf",
+        "meshKey": "cabin__mantel-candle",
+        "pos": [
+          -7.5,
+          -23,
+          18.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "壁炉台暖黄小蜡烛",
+        "layer": "wall-decor",
+        "attachToWall": "wall-north"
+      },
+      {
+        "id": 11,
+        "name": "work-table",
+        "kind": "sdf",
+        "meshKey": "cabin__work-table",
+        "pos": [
+          12.5,
+          -18.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "北窗原木书桌",
+        "layer": "furniture"
+      },
+      {
+        "id": 12,
+        "name": "jewelry-cabinet",
+        "kind": "sdf",
+        "meshKey": "cabin__jewelry-cabinet",
+        "pos": [
+          -23.5,
+          4,
+          3.499799966812134
+        ],
+        "yawOffset": 1.5707963267948966,
+        "labelZh": "西窗实木展示矮柜",
+        "layer": "furniture"
+      },
+      {
+        "id": 13,
+        "name": "cozy-armchair",
+        "kind": "sdf",
+        "meshKey": "cabin__cozy-armchair",
+        "pos": [
+          -9.273004750130227,
+          -3.054496737905816,
+          3.499799966812134
+        ],
+        "yawOffset": 2.670353755551324,
+        "labelZh": "壁炉焦糖扶手椅",
+        "layer": "furniture"
+      },
+      {
+        "id": 14,
+        "name": "entry-bench",
+        "kind": "sdf",
+        "meshKey": "cabin__entry-bench",
+        "pos": [
+          14,
+          12.5,
+          3.499799966812134
+        ],
+        "yawOffset": -0.2,
+        "labelZh": "玄关原木长凳",
+        "layer": "furniture"
+      },
+      {
+        "id": 15,
+        "name": "floor-lamp",
+        "kind": "sdf",
+        "meshKey": "cabin__floor-lamp",
+        "pos": [
+          -24.5,
+          -19.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "复古暖黄落地灯",
+        "layer": "furniture"
+      },
+      {
+        "id": 16,
+        "name": "plant-north",
+        "kind": "sdf",
+        "meshKey": "cabin__plant-north",
+        "pos": [
+          25.5,
+          -21,
+          3.499799966812134
+        ],
+        "yawOffset": 0.3,
+        "labelZh": "北角绿植盆栽",
+        "layer": "furniture"
+      },
+      {
+        "id": 17,
+        "name": "plant-west",
+        "kind": "sdf",
+        "meshKey": "cabin__plant-north",
+        "pos": [
+          -24.5,
+          20.5,
+          3.499799966812134
+        ],
+        "yawOffset": 1.4,
+        "labelZh": "西角绿植盆栽",
+        "layer": "furniture"
+      },
+      {
+        "id": 18,
+        "name": "jewelry-box",
+        "kind": "sdf",
+        "meshKey": "cabin__jewelry-box",
+        "pos": [
+          -22.5,
+          4,
+          12.999799966812134
+        ],
+        "yawOffset": 1.5707963267948966,
+        "labelZh": "深蓝丝绒首饰盒（耳钉/胸针）",
+        "layer": "prop"
+      },
+      {
+        "id": 19,
+        "name": "shelf-books",
+        "kind": "sdf",
+        "meshKey": "cabin__shelf-books",
+        "pos": [
+          29.2,
+          -6.2,
+          15.699799966812133
+        ],
+        "yawOffset": 0,
+        "labelZh": "架上精装彩书",
+        "layer": "prop",
+        "attachToWall": "wall-east"
+      },
+      {
+        "id": 20,
+        "name": "shelf-cactus",
+        "kind": "sdf",
+        "meshKey": "cabin__shelf-cactus",
+        "pos": [
+          29.2,
+          1.8,
+          22.299799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "迷你小红花仙人掌",
+        "layer": "prop",
+        "attachToWall": "wall-east"
+      },
+      {
+        "id": 21,
+        "name": "shelf-orb",
+        "kind": "sdf",
+        "meshKey": "cabin__shelf-orb",
+        "pos": [
+          29.2,
+          -6.8,
+          22.299799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "黄铜球摆件",
+        "layer": "prop",
+        "attachToWall": "wall-east"
+      },
+      {
+        "id": 22,
+        "name": "desk-lamp",
+        "kind": "sdf",
+        "meshKey": "cabin__desk-lamp",
+        "pos": [
+          6.5,
+          -20.5,
+          11.299799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "桌面暖黄小台灯",
+        "layer": "prop"
+      },
+      {
+        "id": 23,
+        "name": "desk-notebook",
+        "kind": "sdf",
+        "meshKey": "cabin__desk-notebook",
+        "pos": [
+          17,
+          -18.8,
+          10.299799983408594
+        ],
+        "yawOffset": 0,
+        "labelZh": "翻开的手账本",
+        "layer": "prop"
+      },
+      {
+        "id": 24,
+        "name": "armchair-pillow",
+        "kind": "sdf",
+        "meshKey": "cabin__armchair-pillow",
+        "pos": [
+          -9,
+          -2.2,
+          8.506832122802734
+        ],
+        "yawOffset": 2.670353755551324,
+        "labelZh": "暖米白软抱枕",
+        "layer": "prop"
+      },
+      {
+        "id": 25,
+        "name": "item-mug",
+        "kind": "sdf",
+        "meshKey": "cabin__item-mug",
+        "pos": [
+          11.322861558664652,
+          -16.73288042459541,
+          10.57987267971039
+        ],
+        "yawOffset": 0.5,
+        "labelZh": "热可可马克杯（藏品）",
+        "layer": "prop",
+        "scale": 0.28
+      },
+      {
+        "id": 26,
+        "name": "item-backpack",
+        "kind": "sdf",
+        "meshKey": "cabin__item-backpack",
+        "pos": [
+          13.2,
+          12.2,
+          7.524583284854889
+        ],
+        "yawOffset": -0.2,
+        "labelZh": "焦糖复古双肩包（藏品）",
+        "layer": "prop",
+        "scale": 0.42
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "backpack",
+      "meshKey": "cabin__item-backpack",
+      "baseSize": 82,
+      "triCount": 13286,
+      "thumb": "./thumbs/backpack.png"
+    },
+    {
+      "id": "mug",
+      "meshKey": "cabin__item-mug",
+      "baseSize": 66,
+      "triCount": 15916,
+      "thumb": "./thumbs/mug.png"
+    },
+    {
+      "id": "earring",
+      "meshKey": "item__earring",
+      "baseSize": 74,
+      "triCount": 15450,
+      "thumb": "./thumbs/earring.png"
+    },
+    {
+      "id": "brooch",
+      "meshKey": "item__brooch",
+      "baseSize": 68,
+      "triCount": 11304,
+      "thumb": "./thumbs/brooch.png"
+    }
+  ]
+}
