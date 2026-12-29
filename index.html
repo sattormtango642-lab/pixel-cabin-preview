@@ -4,7 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#121926" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="像素木屋" />
     <title>像素木屋收藏馆 · Pixel Cabin</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23121926'/><path d='M2 8l6-5 6 5v6H2z' fill='%23c45447'/><rect x='4' y='8' width='8' height='6' fill='%23c98c55'/><rect x='6' y='10' width='4' height='4' fill='%23ffc347'/></svg>"
@@ -270,7 +277,13 @@
         min-width: 34px;
       }
 
-      /* Interaction Hint */
+      /* Debug-only elements: hidden in normal mode, revealed only with ?debug=1 */
+      .debug-only { display: none !important; }
+      html[data-debug="1"] .debug-only { display: block !important; }
+      html[data-debug="1"] #detail-specs.debug-only { display: flex !important; }
+      html[data-debug="1"] button.debug-only { display: inline-flex !important; align-items: center; justify-content: center; }
+
+      /* Interaction Hint (debug-only) */
       #hint {
         position: fixed;
         left: 50%;
@@ -854,18 +867,36 @@
           bottom: calc(max(10px, env(safe-area-inset-bottom)) + 58px);
           width: min(340px, calc(100vw - 20px));
         }
-        #detail-scrim { padding: 10px; }
+        #detail-scrim { padding: 12px; }
         #detail-modal {
-          grid-template-columns: 1fr;
-          max-height: calc(100dvh - 20px - env(safe-area-inset-bottom));
+          display: flex;
+          flex-direction: column;
+          width: min(460px, 100%);
+          max-height: 85vh;
+          max-height: 85dvh;
+          overflow-y: auto;
+          overscroll-behavior: contain;
+          -webkit-overflow-scrolling: touch;
         }
-        .detail-left { min-height: 230px; border-right: none; border-bottom: 1px solid var(--border); }
-        .detail-right { padding: 14px 16px; gap: 10px; }
+        .detail-left {
+          flex: 0 0 auto;
+          height: 220px;
+          min-height: 200px;
+          border-right: none;
+          border-bottom: 1px solid var(--border);
+        }
+        .detail-right {
+          flex: 0 0 auto;
+          overflow: visible;
+          padding: 14px 16px calc(16px + env(safe-area-inset-bottom));
+          gap: 10px;
+        }
         #detail-name { font-size: 17px; }
-        #hint { display: none; }
+        #detail-story { min-height: 76px; }
+        #hint { display: none !important; }
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-btaliKKu.js"></script>
+    <script type="module" crossorigin src="./assets/index-C4bsNOsy.js"></script>
   </head>
   <body>
     <div id="app">
@@ -895,8 +926,8 @@
       <!-- 悬停热点名牌 -->
       <div id="hover-tip" class="glass-strong" role="tooltip"></div>
 
-      <!-- 真机性能与触控诊断浮标（点击展开详情） -->
-      <div id="perf-pill" class="glass" role="button" tabindex="0" aria-label="展开或收起渲染与触控诊断信息">
+      <!-- 真机性能与触控诊断浮标（仅 ?debug=1 显示） -->
+      <div id="perf-pill" class="glass debug-only" role="button" tabindex="0" aria-label="展开或收起渲染与触控诊断信息">
         <div class="perf-head" id="perf-summary">真机验证 · 加载中…</div>
         <div class="perf-body" id="perf-detail"></div>
       </div>
@@ -960,8 +991,8 @@
         </div>
       </aside>
 
-      <!-- 操作提示 -->
-      <div id="hint">点击木屋里的背包 / 热可可杯 / 首饰盒看详情 · 打开「摆放编辑」或「物件收纳」可单独移动或收起每件小物</div>
+      <!-- 操作提示（仅 ?debug=1 显示） -->
+      <div id="hint" class="debug-only">点击木屋里的背包 / 热可可杯 / 首饰盒看详情 · 打开「摆放编辑」或「物件收纳」可单独移动或收起每件小物</div>
 
       <!-- 底部精简控制坞 -->
       <nav id="dock" class="glass" aria-label="视图控制">
@@ -1000,8 +1031,8 @@
             <div class="detail-controls">
               <div class="seg">
                 <button class="d-density" type="button" data-density="1" aria-pressed="false">1.0×</button>
-                <button class="d-density" type="button" data-density="1.5" aria-pressed="true">1.5×</button>
-                <button class="d-density" type="button" data-density="2" aria-pressed="false">2.0×</button>
+                <button class="d-density" type="button" data-density="1.5" aria-pressed="false">1.5×</button>
+                <button class="d-density" type="button" data-density="2" aria-pressed="true">2.0×</button>
               </div>
               <button id="detail-spin" class="chip-btn" type="button" aria-pressed="true">自动转</button>
               <button id="detail-zoom-out" class="chip-btn" type="button">−</button>
@@ -1037,12 +1068,12 @@
               <textarea id="detail-story" spellcheck="false"></textarea>
             </div>
 
-            <div id="detail-specs" class="detail-specs"></div>
+            <div id="detail-specs" class="detail-specs debug-only"></div>
 
             <div class="detail-actions">
               <button id="detail-locate" class="action-primary" type="button">在木屋中高亮定位</button>
-              <button id="detail-export-png" class="panel-btn" type="button">导出 4× 透明 PNG</button>
-              <button id="detail-export-strip" class="panel-btn" type="button">导出 8 方向精灵图</button>
+              <button id="detail-export-png" class="panel-btn debug-only" type="button">导出 4× 透明 PNG</button>
+              <button id="detail-export-strip" class="panel-btn debug-only" type="button">导出 8 方向精灵图</button>
             </div>
           </div>
         </section>
